@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>HORÁRIO DE AULAS EETEPA</title>
+  <link rel="stylesheet" href="hora.css">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <img src="logo.png" alt="Logo EETEPA">
+  <h1>HORÁRIO DE AULAS EETEPA</h1>
+
+  <div class="painel-botoes">
+    <button data-cor="vermelho">🔴 Não vem</button>
+    <button data-cor="amarelo">🟡 Esperando conclusão</button>
+    <button data-cor="nenhum">❌ Limpar</button>
+  </div>
+
+  <div id="mensagem"></div>
+
+  <table id="tabelaHorarios">
+    <thead>
+      <tr>
+        <th class="editavel" data-id="LO1M_q">Horário</th>
+        <th class="editavel" data-id="LO1M_w">Segunda</th>
+        <th class="editavel" data-id="LO1M_e">Terça</th>
+        <th class="editavel" data-id="LO1M_r">Quarta</th>
+        <th class="editavel" data-id="LO1M_t">Quinta</th>
+        <th class="editavel" data-id="LO1M_y">Sexta</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>7:20 - 8:00</td>
+        <td class="editavel" data-id="LO1M_u"></td>
+        <td class="editavel" data-id="LO1M_i">Geografia</td>
+        <td class="editavel" data-id="LO1M_o"></td>
+        <td class="editavel" data-id="LO1M_p">Matemática</td>
+        <td class="editavel" data-id="LO1M_a"></td>
+      </tr>
+      <tr>
+        <td>8:00 - 8:40</td>
+        <td class="editavel" data-id="LO1M_s">Física</td>
+        <td class="editavel" data-id="LO1M_d">Geografia</td>
+        <td class="editavel" data-id="LO1M_f">Gest. Transpote I</td>
+        <td class="editavel" data-id="LO1M_g">Matemática</td>
+        <td class="editavel" data-id="LO1M_h">Filosofia</td>
+      </tr>
+      <tr>
+        <td>8:40 - 9:20</td>
+        <td class="editavel" data-id="LO1M_j">Física</td>
+        <td class="editavel" data-id="LO1M_k">Inglês</td>
+        <td class="editavel" data-id="LO1M_l">Gest. Transporte I</td>
+        <td class="editavel" data-id="LO1M_z">Português</td>
+        <td class="editavel" data-id="LO1M_x">Português</td>
+      </tr>
+      <tr>
+        <td>9:20 - 10:00</td>
+        <td class="editavel" data-id="LO1M_c">Educação Física</td>
+        <td class="editavel" data-id="LO1M_v">Sociologia</td>
+        <td class="editavel" data-id="LO1M_b">Contab. Aplicada</td>
+        <td class="editavel" data-id="LO1M_n">Português</td>
+        <td class="editavel" data-id="LO1M_m">Português</td>
+      </tr>
+      <tr class="intervalo">
+        <td colspan="6">10:00 - 10:15 (Intervalo)</td>
+      </tr>
+      <tr>
+        <td>10:15 - 10:55</td>
+        <td class="editavel" data-id="LO1M_1">Arte</td>
+        <td class="editavel" data-id="LO1M_2">Biologia</td>
+        <td class="editavel" data-id="LO1M_3">História</td>
+        <td class="editavel" data-id="LO1M_4"></td>
+        <td class="editavel" data-id="LO1M_5">Projeto de Vida</td>
+      </tr>
+      <tr>
+        <td>10:55 - 11:35</td>
+        <td class="editavel" data-id="LO1M_6">Química</td>
+        <td class="editavel" data-id="LO1M_7">Biologia</td>
+        <td class="editavel" data-id="LO1M_8">História</td>
+        <td class="editavel" data-id="LO1M_9">Educação Ambiental</td>
+        <td class="editavel" data-id="LO1M_0">Matemática</td>
+      </tr>
+      <tr>
+        <td>11:35 - 12:15</td>
+        <td class="editavel" data-id="LO1M_qq">Química</td>
+        <td class="editavel" data-id="LO1M_qw"></td>
+        <td class="editavel" data-id="LO1M_qe"></td>
+        <td class="editavel" data-id="LO1M_qew"></td>
+        <td class="editavel" data-id="LO1M_qewe">Matemática</td>
+      </tr>
+    </tbody>
+  </table>
+
+      <script src="firebase.js"></script>
+  <script src="main.js"></script>
+      
+</body>
+</html>

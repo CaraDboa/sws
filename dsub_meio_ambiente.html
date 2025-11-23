@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>HORÁRIO DE AULAS EETEPA</title>
+  <link rel="stylesheet" href="hora.css">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <img src="logo.png" alt="Logo EETEPA">
+  <h1>HORÁRIO DE AULAS EETEPA</h1>
+
+  <div class="painel-botoes">
+    <button data-cor="vermelho">🔴 Não vem</button>
+    <button data-cor="amarelo">🟡 Esperando conclusão</button>
+    <button data-cor="nenhum">❌ Limpar</button>
+  </div>
+
+  <div id="mensagem"></div>
+
+  <table id="tabelaHorarios">
+    <thead>
+      <tr>
+        <th>Horário</th>
+        <th>Segunda</th>
+        <th>Terça</th>
+        <th>Quarta</th>
+        <th>Quinta</th>
+        <th>Sexta</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>13:20 - 14:00</td>
+        <td class="editavel" data-id="MAST_q">Conser. Fauna e Flora</td>
+        <td class="editavel" data-id="MAST_w"></td>
+        <td class="editavel" data-id="MAST_e"></td>
+        <td class="editavel" data-id="MAST_r">Poluição Degradação Amb.</td>
+        <td class="editavel" data-id="MAST_t">Empreededorismo, Inovação e Criatividade</td>
+      </tr>
+      <tr>
+        <td>14:00 - 14:40</td>
+        <td class="editavel" data-id="MAST_y">Conser. Fauna e Flora</td>
+        <td class="editavel" data-id="MAST_u">Gest. REC HID. ANA. da Água</td>
+        <td class="editavel" data-id="MAST_i">Projeto Int.</td>
+        <td class="editavel" data-id="MAST_o">Poluição Degradação Amb.</td>
+        <td class="editavel" data-id="MAST_p">Empreededorismo, Inovação e Criatividade</td>
+      </tr>
+      <tr>
+        <td>14:40 - 15:20</td>
+        <td class="editavel" data-id="MAST_a">Conser. Fauna e Flora</td>
+        <td class="editavel" data-id="MAST_s">Gest. REC. HID. ANA. da Água</td>
+        <td class="editavel" data-id="MAST_d">Projeto Int.</td>
+        <td class="editavel" data-id="MAST_f">Geografia Ambiental</td>
+        <td class="editavel" data-id="MAST_g">Empreededorismo, Inovação e Criatividade</td>
+      </tr>
+      <tr>
+        <td>15:20 - 16:00</td>
+        <td class="editavel" data-id="MAST_h">Microbiologia Ambiental</td>
+        <td class="editavel" data-id="MAST_j">Gest. REC. HID. ANA. da Água</td>
+        <td class="editavel" data-id="MAST_k">Avaliação Impacto Amb.</td>
+        <td class="editavel" data-id="MAST_l">Geografia Ambiental</td>
+        <td class="editavel" data-id="MAST_z"></td>
+      <tr class="intervalo">
+        <td colspan="6">16:00 - 16:15 (Intervalo)</td>
+      </tr>
+      <tr>
+        <td>16:15 - 16:55</td>
+        <td class="editavel" data-id="MAST_x">Microbiologia Ambiental</td>
+        <td class="editavel" data-id="MAST_c">Vigilância Sani. Ambiental</td>
+        <td class="editavel" data-id="MAST_v">Avaliação Impacto Amb.</td>
+        <td class="editavel" data-id="MAST_b">Geografia Ambiental</td>
+        <td class="editavel" data-id="MAST_n"></td>
+      </tr>
+      <tr>
+        <td>16:55 - 17:35</td>
+        <td class="editavel" data-id="MAST_m"></td>
+        <td class="editavel" data-id="MAST_1">Vigilância Sani. Ambiental</td>
+        <td class="editavel" data-id="MAST_2">Avaliação Impacto Amb.</td>
+        <td class="editavel" data-id="MAST_3">Informática</td>
+        <td class="editavel" data-id="MAST_4"></td>
+      </tr>
+      <tr>
+        <td>17:35 - 18:15</td>
+        <td class="editavel" data-id="MAST_5"></td>
+        <td class="editavel" data-id="MAST_6">Vigilância Sani. Ambiental</td>
+        <td class="editavel" data-id="MAST_7"></td>
+        <td class="editavel" data-id="MAST_8">Informática</td>
+        <td class="editavel" data-id="MAST_9"></td>
+      </tr>
+    </tbody>
+  </table>
+
+ <script src="firebase.js"></script>
+  <script src="main.js"></script>
+ 
+</body>
+</html>

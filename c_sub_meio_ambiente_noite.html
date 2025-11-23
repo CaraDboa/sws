@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>HORÁRIO DE AULAS EETEPA</title>
+  <link rel="stylesheet" href="hora.css">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <img src="logo.png" alt="Logo EETEPA">
+  <h1>HORÁRIO DE AULAS EETEPA</h1>
+
+  <div class="painel-botoes">
+    <button data-cor="vermelho">🔴 Não vem</button>
+    <button data-cor="amarelo">🟡 Esperando conclusão</button>
+    <button data-cor="nenhum">❌ Limpar</button>
+  </div>
+
+  <div id="mensagem"></div>
+
+  <table id="tabelaHorarios">
+    <thead>
+      <tr>
+        <th>Horário</th>
+        <th>Segunda</th>
+        <th>Terça</th>
+        <th>Quarta</th>
+        <th>Quinta</th>
+        <th>Sexta</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>19:00 - 19:35</td>
+      <td class="editavel" data-id="MA3N_q">Microbiologia</td>
+      <td class="editavel" data-id="MA3N_w">Informática</td>
+      <td class="editavel" data-id="MA3N_r">VSSA</td>
+      <td class="editavel" data-id="MA3N_y">Gest. de Res. Sol</td>
+      </tr>
+      <tr>
+        <td>19:35 - 20:10</td>
+        <td class="editavel" data-id="MA3N_t">Microbiologia</td>
+        <td class="editavel" data-id="MA3N_u">AIA</td>
+        <td class="editavel" data-id="MA3N_i">Informática</td>
+        <td class="editavel" data-id="MA3N_o">VSSA</td>
+        <td class="editavel" data-id="MA3N_p">Gest. de Res. Sol</td>
+      </tr>
+      <tr>
+        <td>20:10 - 20:45</td>
+        <td class="editavel" data-id="MA3N_a">Microbiologia</td>
+        <td class="editavel" data-id="MA3N_s">Projeto INT</td>
+        <td class="editavel" data-id="MA3N_d">Climatologia</td>
+        <td class="editavel" data-id="MA3N_f">VSSA</td>
+        <td class="editavel" data-id="MA3N_g"></td>
+      </tr>
+      <tr>
+        <td>20:45 - 21:20</td>
+        <td class="editavel" data-id="MA3N_h">P.Degradação Amb</td>
+        <td class="editavel" data-id="MA3N_j">Conservação</td>
+        <td class="editavel" data-id="MA3N_k">Climatologia</td>
+        <td class="editavel" data-id="MA3N_l">Geo. Amb</td>
+        <td class="editavel" data-id="MA3N_z"></td>
+      </tr>
+      <tr>
+        <td>21:20 - 21:55</td>
+        <td class="editavel" data-id="MA3N_x">P.Degradação Amb</td>
+        <td class="editavel" data-id="MA3N_c">Conservação</td>
+        <td class="editavel" data-id="MA3N_v">Climatologia</td>
+        <td class="editavel" data-id="MA3N_b">Agroecologia</td>
+        <td class="editavel" data-id="MA3N_n"></td>
+      </tr>
+      <tr>
+    </tbody>
+  </table>
+
+    <script src="firebase.js"></script>
+  <script src="main.js"></script>
+    
+</body>
+</html>

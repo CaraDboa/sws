@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>HORÁRIO DE AULAS EETEPA</title>
+  <link rel="stylesheet" href="hora.css">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <img src="logo.png" alt="Logo EETEPA">
+ 
+  <div class="painel-botoes">
+    <button data-cor="vermelho">🔴 Não vem</button>
+    <button data-cor="amarelo">🟡 Esperando conclusão</button>
+    <button data-cor="nenhum">❌ Limpar</button>
+  </div>
+
+  <div id="mensagem"></div>
+
+  <table id="tabelaHorarios">
+    <thead>
+      <tr>
+        <th>Horário</th>
+        <th>Segunda</th>
+        <th>Terça</th>
+        <th>Quarta</th>
+        <th>Quinta</th>
+        <th>Sexta</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>19:00 - 19:35</td>
+        <td class="editavel" data-id="AD1N_q">Projeto de Vida</td>
+        <td class="editavel" data-id="AD1N_w">Português</td>
+        <td class="editavel" data-id="AD1N_e">Economia Mercado</td>
+        <td class="editavel" data-id="AD1N_r">Matemática</td>
+        <td class="editavel" data-id="AD1N_t">Filosofia</td>
+      </tr>
+      <tr>
+        <td>19:35 - 20:10</td>
+        <td class="editavel" data-id="AD1N_u">Ed. Amb. Sust. CLima</td>
+        <td class="editavel" data-id="AD1N_i">Português</td>
+        <td class="editavel" data-id="AD1N_p">Economia Mercado</td>
+        <td class="editavel" data-id="AD1N_a">Matemática</td>
+        <td class="editavel" data-id="AD1N_s">História</td>
+      </tr>
+      <tr>
+        <td>20:10 - 20:45</td>
+        <td class="editavel" data-id="AD1N_d">Ed. Física</td>
+        <td class="editavel" data-id="AD1N_f">Geografia</td>
+        <td class="editavel" data-id="AD1N_g">Arte</td>
+        <td class="editavel" data-id="AD1N_h">Sociologia</td>
+        <td class="editavel" data-id="AD1N_j">Fundamentos Adm</td>
+      </tr>
+      <tr>
+        <td>20:45 - 21:20</td>
+        <td class="editavel" data-id="AD1N_k">Estatística Aplicada</td>
+        <td class="editavel" data-id="AD1N_l">Informática Aplicada</td>
+        <td class="editavel" data-id="AD1N_z"></td>
+        <td class="editavel" data-id="AD1N_x">Biologia</td>
+        <td class="editavel" data-id="AD1N_c">Fundamentos Adm</td>
+      </tr>
+      <tr>
+        <td class="editavel" data-id="AD1N_v">21:20 - 21:50</td>
+        <td class="editavel" data-id="AD1N_b">Estatística Aplicada</td>
+        <td class="editavel" data-id="AD1N_n">Física</td>
+        <td class="editavel" data-id="AD1N_1">Inglês</td>
+        <td class="editavel" data-id="AD1N_2">Química</td>
+        <td></td>
+      </tr>
+      <tr>
+    </tbody>
+  </table>
+
+   <script src="firebase.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>HORÁRIO DE AULAS EETEPA</title>
+  <link rel="stylesheet" href="hora.css">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <img src="logo.png" alt="Logo EETEPA">
+  <h1>HORÁRIO DE AULAS EETEPA</h1>
+
+<div class="painel-botoes">
+    <button data-cor="vermelho">🔴 Não vem</button>
+    <button data-cor="amarelo">🟡 Esperando conclusão</button>
+    <button data-cor="nenhum">❌ Limpar</button>
+  </div>
+
+  <div id="mensagem"></div>
+
+  <table id="tabelaHorarios">
+    <thead>
+      <tr>
+        <th>Horário</th>
+        <th>Segunda</th>
+        <th>Terça</th>
+        <th>Quarta</th>
+        <th>Quinta</th>
+        <th>Sexta</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>13:20 - 14:00</td>
+        <td class="editavel" data-id="RC2T_q">Biologia</td>
+        <td class="editavel" data-id="RC2T_w">Sociologia</td>
+        <td class="editavel" data-id="RC2T_e">Arte</td>
+        <td class="editavel" data-id="RC2T_r">Ed. Física</td>
+        <td class="editavel" data-id="RC2T_t">Rede de Comp. III</td>
+      </tr>
+      <tr>
+        <td>14:00 - 14:40</td>
+        <td class="editavel" data-id="RC2T_y">Biologia</td>
+        <td class="editavel" data-id="RC2T_u">Proj. Vida</td>
+        <td class="editavel" data-id="RC2T_i">Inglês</td>
+        <td class="editavel" data-id="RC2T_o"></td>
+        <td class="editavel" data-id="RC2T_p">Rede de Comp. III</td>
+      </tr>
+      <tr>
+        <td>14:40 - 15:20</td>
+        <td class="editavel" data-id="RC2T_a">Química</td>
+        <td class="editavel" data-id="RC2T_s">Adm. Redes III</td>
+        <td class="editavel" data-id="RC2T_d">Potuguês</td>
+        <td class="editavel" data-id="RC2T_f">História</td>
+        <td class="editavel" data-id="RC2T_g">Matemática</td>
+      </tr>
+      <tr>
+        <td>15:20 - 16:00</td>
+        <td class="editavel" data-id="RC2T_h">Química</td>
+        <td class="editavel" data-id="RC2T_j">Adm. Redes III</td>
+        <td class="editavel" data-id="RC2T_k">Português</td>
+        <td class="editavel" data-id="RC2T_l">História</td>
+        <td class="editavel" data-id="RC2T_z">Matemática</td>
+      </tr>
+      <tr class="intervalo">
+        <td colspan="6">16:00 - 16:15 (Intervalo)</td>
+      </tr>
+      <tr>
+        <td>16:15 - 16:55</td>
+        <td class="editavel" data-id="RC2T_x">Geografia</td>
+        <td class="editavel" data-id="RC2T_c">Física</td>
+        <td class="editavel" data-id="RC2T_v">Matemática</td>
+        <td class="editavel" data-id="RC2T_b">Ed. Ambiental</td>
+        <td class="editavel" data-id="RC2T_n">Adm. Rede I</td>
+      </tr>
+      <tr>
+        <td>16:55 - 17:35</td>
+        <td class="editavel" data-id="RC2T_m">Geografia</td>
+        <td class="editavel" data-id="RC2T_1">Física</td>
+        <td class="editavel" data-id="RC2T_2">Português</td>
+        <td class="editavel" data-id="RC2T_3"></td>
+        <td class="editavel" data-id="RC2T_4">Adm. Rede I</td>
+      </tr>
+      <tr>
+        <td>17:35 - 18:15</td>
+        <td class="editavel" data-id="RC2T_5">Matemática</td>
+        <td class="editavel" data-id="RC2T_6"></td>
+        <td class="editavel" data-id="RC2T_7">Português</td>
+        <td class="editavel" data-id="RC2T_8"></td>
+        <td class="editavel" data-id="RC2T_9">Legislação Aplicada</td>
+      </tr>
+    </tbody>
+  </table>
+
+    <script src="firebase.js"></script>
+  <script src="main.js"></script>
+    
+</body>
+</html>

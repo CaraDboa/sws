@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Login</title>
+</head>
+<body>
+    <div class="main-login">
+        <div class="left-login">
+            <h1 class="texto-sobre-img">Sistema de Horários Escolares EETEPA
+Projeto desenvolvido para facilitar o acesso aos horários de aulas das turmas da EETEPA, substituindo o uso de papéis e tornando as informações mais organizadas e acessíveis.
+O sistema permite visualizar os horários por turma, destacar faltas e possíveis ausências, e foi criado com foco em praticidade, design limpo e aprendizado de desenvolvimento web com HTML, CSS e JavaScript.</h1>
+            <img src="innovation-animate(1).svg" class="left-login-image" alt="aa">
+        </div>
+        <div class="right-login">
+            <div class="card-login">
+                <img src="logo.png" class="left-login-image-logo"alt="ao">
+             <h1>LOGIN</h1>
+           <div class="textfield">
+    <label for="usuario">User-admin</label>
+    <input id="usuario" type="text" placeholder="usuario">
+</div>
+
+<div class="textfield">
+    <label for="senha">Senha</label>
+    <input id="senha" type="password" placeholder="Senha">
+</div>
+
+<button class="btn-login" onclick="fazerLogin()">Login</button>
+        </div>
+     </div>
+  <script src="firebase.js"></script>
+  <script src="main.js"></script>
+</body>

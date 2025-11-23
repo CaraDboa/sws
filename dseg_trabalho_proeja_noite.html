@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>HORÁRIO DE AULAS EETEPA</title>
+  <link rel="stylesheet" href="hora.css">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <img src="logo.png" alt="Logo EETEPA">
+  <h1>HORÁRIO DE AULAS EETEPA</h1>
+
+  <div class="painel-botoes">
+    <button data-cor="vermelho">🔴 Não vem</button>
+    <button data-cor="amarelo">🟡 Esperando conclusão</button>
+    <button data-cor="nenhum">❌ Limpar</button>
+  </div>
+
+  <div id="mensagem"></div>
+
+  <table id="tabelaHorarios">
+    <thead>
+      <tr>
+        <th>Horário</th>
+        <th>Segunda</th>
+        <th>Terça</th>
+        <th>Quarta</th>
+        <th>Quinta</th>
+        <th>Sexta</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>19:00 - 19:35</td>
+        <td class="editavel" data-id="STSN_q">Projeto de Vida</td>
+        <td class="editavel" data-id="STSN_w">Geografia</td>
+        <td class="editavel" data-id="STSN_e">Biologia</td>
+        <td class="editavel" data-id="STSN_r">Química</td>
+        <td class="editavel" data-id="STSN_t">Primeiros Socorros</td>
+      </tr>
+      <tr>
+        <td>19:35 - 20:10</td>
+        <td class="editavel" data-id="STSN_y">Ed.Física</td>
+        <td class="editavel" data-id="STSN_u">Física</td>
+        <td class="editavel" data-id="STSN_i">Arte</td>
+        <td class="editavel" data-id="STSN_o">Sociologia</td>
+        <td class="editavel" data-id="STSN_p">Primeiros Socorros</td>
+      </tr>
+      <tr>
+        <td>20:10 - 20:45</td>
+        <td class="editavel" data-id="STSN_sa">Edu Amb Sust Clima</td>
+        <td class="editavel" data-id="STSN_s">Matemática</td>
+        <td class="editavel" data-id="STSN_d">Acidente TRAB</td>
+        <td class="editavel" data-id="STSN_f">Inglês</td>
+        <td class="editavel" data-id="STSN_g">Português</td>
+      </tr>
+      <tr>
+        <td>20:45 - 21:20</td>
+        <td class="editavel" data-id="STSN_h">Hig e Med</td>
+        <td class="editavel" data-id="STSN_j">Matemática</td>
+        <td class="editavel" data-id="STSN_k">Acidente TRAB</td>
+        <td class="editavel" data-id="STSN_l">Projeto INT</td>
+        <td class="editavel" data-id="STSN_z">Português</td>
+      </tr>
+      <tr>
+        <td>21:20 - 21:55</td>
+        <td class="editavel" data-id="STSN_x">Hig e Med</td>
+        <td class="editavel" data-id="STSN_c">P.C.P</td>
+        <td class="editavel" data-id="STSN_v"></td>
+        <td class="editavel" data-id="STSN_b">Projeto INT</td>
+        <td class="editavel" data-id="STSN_n">História e Filos</td>
+      </tr>
+      <tr>
+    </tbody>
+  </table>
+
+ <script src="firebase.js"></script>
+  <script src="main.js"></script>
+ 
+</body>
+</html>

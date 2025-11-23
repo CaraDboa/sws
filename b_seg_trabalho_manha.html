@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>HORÁRIO DE AULAS EETEPA</title>
+  <link rel="stylesheet" href="hora.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <img src="logo.png" alt="Logo EETEPA">
+  <h1>HORÁRIO DE AULAS EETEPA</h1>
+
+  <div class="painel-botoes">
+    <button data-cor="vermelho">🔴 Não vem</button>
+    <button data-cor="amarelo">🟡 Esperando conclusão</button>
+    <button data-cor="nenhum">❌ Limpar</button>
+  </div>
+
+  <div id="mensagem"></div>
+
+  <table id="tabelaHorarios">
+    <thead>
+      <tr>
+        <th>Horário</th>
+        <th>Segunda</th>
+        <th>Terça</th>
+        <th>Quarta</th>
+        <th>Quinta</th>
+        <th>Sexta</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>7:20 - 8:00</td>
+        <td class="editavel" data-id="ST2M_q">Biologia</td>
+        <td class="editavel" data-id="ST2M_w">Projeto de Vida</td>
+        <td class="editavel" data-id="ST2M_e">História</td>
+        <td class="editavel" data-id="ST2M_r">PREV CONTR PERDAS</td>
+        <td class="editavel" data-id="ST2M_t">Português</td>
+      </tr>
+      <tr>
+        <td>8:00 - 8:40</td>
+        <td class="editavel" data-id="ST2M_y">Biologia</td>
+        <td class="editavel" data-id="ST2M_u">Química</td>
+        <td class="editavel" data-id="ST2M_i">História</td>
+        <td class="editavel" data-id="ST2M_o">PREV CONTR PERDAS</td>
+        <td class="editavel" data-id="ST2M_p">Português</td>
+      </tr>
+      <tr>
+        <td>8:40 - 9:20</td>
+        <td class="editavel" data-id="ST2M_a">LEG NOR SEG TRAB</td>
+        <td class="editavel" data-id="ST2M_s">Química</td>
+        <td class="editavel" data-id="ST2M_d">Geografia</td>
+        <td class="editavel" data-id="ST2M_f">PREV CONTR PERDAS</td>
+        <td class="editavel" data-id="ST2M_g">Informática Aplicada</td>
+      </tr>
+      <tr>
+        <td>9:20 - 10:00</td>
+        <td class="editavel" data-id="ST2M_h">LEG NOR SEG TRAB</td>
+        <td class="editavel" data-id="ST2M_j">Inglês</td>
+        <td class="editavel" data-id="ST2M_k">Geografia</td>
+        <td class="editavel" data-id="ST2M_l">Ed.Física</td>
+        <td class="editavel" data-id="ST2M_z">Informática Aplicada</td>
+      </tr>
+      <tr class="intervalo">
+        <td colspan="6">16:00 - 16:15 (Intervalo)</td>
+      </tr>
+      <tr>
+        <td>10:15 - 10:55</td>
+        <td class="editavel" data-id="ST2M_x">LEG NOR SEG TRAB</td>
+        <td class="editavel" data-id="ST2M_c"></td>
+        <td class="editavel" data-id="ST2M_v">Matemática</td>
+        <td class="editavel" data-id="ST2M_b">Matemática</td>
+        <td class="editavel" data-id="ST2M_n">Matemática</td>
+      </tr>
+      <tr>
+        <td>10:55 - 11:35</td>
+        <td class="editavel" data-id="ST2M_m">Física</td>
+        <td class="editavel" data-id="ST2M_1">Arte</td>
+        <td class="editavel" data-id="ST2M_2">Português</td>
+        <td class="editavel" data-id="ST2M_3">Matemáti>
+        <td class="editavel" data-id="ST2M_4">Filosofia</td>
+      </tr>
+      <tr>
+        <td>11:35 - 12:15</td>
+        <td class="editavel" data-id="ST2M_5">Física</td>
+        <td class="editavel" data-id="ST2M_6">Sociologia</td>
+        <td class="editavel" data-id="ST2M_7">Português</td>
+        <td class="editavel" data-id="ST2M_8">Ed.Ambiental</td>
+        <td class="editavel" data-id="ST2M_9">Port Aplicado</td>
+      </tr>
+    </tbody>
+  </table>
+
+    <script src="firebase.js"></script>
+  <script src="main.js"></script>
+    
+</body>
+</html>

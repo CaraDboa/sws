@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>HORÁRIO DE AULAS EETEPA</title>
+  <link rel="stylesheet" href="hora.css">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <img src="logo.png" alt="Logo EETEPA">
+  <h1>HORÁRIO DE AULAS EETEPA</h1>
+
+  <div class="painel-botoes">
+    <button data-cor="vermelho">🔴 Não vem</button>
+    <button data-cor="amarelo">🟡 Esperando conclusão</button>
+    <button data-cor="nenhum">❌ Limpar</button>
+  </div>
+
+  <div id="mensagem"></div>
+
+  <table id="tabelaHorarios">
+    <thead>
+      <tr>
+        <th>Horário</th>
+        <th>Segunda</th>
+        <th>Terça</th>
+        <th>Quarta</th>
+        <th>Quinta</th>
+        <th>Sexta</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>13:20 - 14:00</td>
+        <td class="editavel" data-id="LOST_q"></td>
+        <td class="editavel" data-id="LOST_w">Estatística Aplicada</td>
+        <td class="editavel" data-id="LOST_e"></td>
+        <td class="editavel" data-id="LOST_r"></td>
+        <td class="editavel" data-id="LOST_t"></td>
+      </tr>
+      <tr>
+        <td>14:00 - 14:40</td>
+        <td class="editavel" data-id="LOST_y"></td>
+        <td class="editavel" data-id="LOST_u">Estatística Aplicada.</td>
+        <td class="editavel" data-id="LOST_i"></td>
+        <td class="editavel" data-id="LOST_o"></td>
+        <td class="editavel" data-id="LOST_p"></td>
+      </tr>
+      <tr>
+        <td>14:40 - 15:20</td>
+        <td class="editavel" data-id="LOST_a"></td>
+        <td class="editavel" data-id="LOST_s">Saúde e Seg. Trabalho</td>
+        <td class="editavel" data-id="LOST_d"></td>
+        <td class="editavel" data-id="LOST_f"></td>
+        <td class="editavel" data-id="LOST_g"></td>
+      </tr>
+      <tr>
+        <td>15:20 - 16:00</td>
+        <td class="editavel" data-id="LOST_h"></td>
+        <td class="editavel" data-id="LOST_j">Saúde e Seg. Trabalho</td>
+        <td class="editavel" data-id="LOST_k"></td>
+        <td class="editavel" data-id="LOST_l"></td>
+        <td class="editavel" data-id="LOST_z"></td>
+      </tr>
+      <tr class="intervalo">
+        <td colspan="6">16:00 - 16:15 (Intervalo)</td>
+      </tr>
+      <tr>
+        <td>16:15 - 16:55</td>
+        <td class="editavel" data-id="LOST_x"></td>
+        <td class="editavel" data-id="LOST_c">Tecnologia da Informação</td>
+        <td class="editavel" data-id="LOST_v"></td>
+        <td class="editavel" data-id="LOST_b"></td>
+        <td class="editavel" data-id="LOST_n"></td>
+      </tr>
+      <tr>
+        <td>16:55 - 17:35</td>
+        <td class="editavel" data-id="LOST_m"></td>
+        <td class="editavel" data-id="LOST_1">Tecnologia da Informação</td>
+        <td class="editavel" data-id="LOST_2"></td>
+        <td class="editavel" data-id="LOST_3"></td>
+        <td class="editavel" data-id="LOST_4"></td>
+      </tr>
+      <tr>
+        <td>17:35 - 18:15</td>
+        <td class="editavel" data-id="LOST_5"></td>
+        <td class="editavel" data-id="LOST_6">Tecnologia da Informação</td>
+        <td class="editavel" data-id="LOST_7"></td>
+        <td class="editavel" data-id="LOST_8"></td>
+        <td class="editavel" data-id="LOST_9"></td>
+      </tr>
+    </tbody>
+  </table>
+
+<script src="firebase.js"></script>
+  <script src="main.js"></script>
+
+</body>
+</html>

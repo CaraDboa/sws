@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>HORÁRIO DE AULAS EETEPA</title>
+  <link rel="stylesheet" href="hora.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <img src="logo.png" alt="Logo EETEPA">
+  <h1>HORÁRIO DE AULAS EETEPA</h1>
+
+  <div class="painel-botoes">
+    <button data-cor="vermelho">🔴 Não vem</button>
+    <button data-cor="amarelo">🟡 Esperando conclusão</button>
+    <button data-cor="nenhum">❌ Limpar</button>
+  </div>
+
+  <div id="mensagem"></div>
+
+  <table id="tabelaHorarios">
+    <thead>
+      <tr>
+        <th>Horário</th>
+        <th>Segunda</th>
+        <th>Terça</th>
+        <th>Quarta</th>
+        <th>Quinta</th>
+        <th>Sexta</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>13:20 - 14:00</td>
+        <td class="editavel" data-id="ST1T_q">Informática Aplicada</td>
+        <td class="editavel" data-id="ST1T_w">Química</td>
+        <td class="editavel" data-id="ST1T_e">Matemática</td>
+        <td class="editavel" data-id="ST1T_r">Português</td>
+        <td class="editavel" data-id="ST1T_t">Português</td>
+      </tr>
+      <tr>
+        <td>14:00 - 14:40</td>
+        <td class="editavel" data-id="ST1T_y">Informática Aplicada</td>
+        <td class="editavel" data-id="ST1T_u">Química</td>
+        <td class="editavel" data-id="ST1T_i">Matemática</td>
+        <td class="editavel" data-id="ST1T_o">Português</td>
+        <td class="editavel" data-id="ST1T_p">Português</td>
+      </tr>
+      <tr>
+        <td>14:40 - 15:20</td>
+        <td class="editavel" data-id="ST1T_a">Física</td>
+        <td class="editavel" data-id="ST1T_s">Biologia</td>
+        <td class="editavel" data-id="ST1T_d">Acidente de Trab.</td>
+        <td class="editavel" data-id="ST1T_f">Filosofia</td>
+        <td class="editavel" data-id="ST1T_g">Ed. Física</td>
+      </tr>
+      <tr>
+        <td>15:20 - 16:00</td>
+        <td class="editavel" data-id="ST1T_h">Física</td>
+        <td class="editavel" data-id="ST1T_j">Biologia</td>
+        <td class="editavel" data-id="ST1T_k">Acidente de Trab.</td>
+        <td class="editavel" data-id="ST1T_l">Prev. Controle Pedras</td>
+        <td class="editavel" data-id="ST1T_z">Sistema de Infor.</td>
+      </tr>
+      <tr class="intervalo">
+        <td colspan="6">16:00 - 16:15 (Intervalo)</td>
+      </tr>
+      <tr>
+        <td>16:15 - 16:55</td>
+        <td class="editavel" data-id="ST1T_x">Inglês</td>
+        <td class="editavel" data-id="ST1T_c">Geografia</td>
+        <td class="editavel" data-id="ST1T_v">Primeiros Socor.</td>
+        <td class="editavel" data-id="ST1T_b">História</td>
+        <td class="editavel" data-id="ST1T_n">Matemática</td>
+      </tr>
+      <tr>
+        <td>16:55 - 17:35</td>
+        <td class="editavel" data-id="ST1T_m">Sociologia</td>
+        <td class="editavel" data-id="ST1T_1">Geografia</td>
+        <td class="editavel" data-id="ST1T_2">Primeiros Socor.</td>
+        <td class="editavel" data-id="ST1T_3">História</td>
+        <td class="editavel" data-id="ST1T_4">Matemática</td>
+      </tr>
+      <tr>
+        <td>17:35 - 18:15</td>
+        <td class="editavel" data-id="ST1T_5">Arte</td>
+        <td class="editavel" data-id="ST1T_6"></td>
+        <td class="editavel" data-id="ST1T_7">Primeiros Socor.</td>
+        <td class="editavel" data-id="ST1T_8">Prev. Controle Pedras</td>
+        <td class="editavel" data-id="ST1T_9">Projeto de Vida</td>
+      </tr>
+    </tbody>
+  </table>
+
+      <script src="firebase.js"></script>
+  <script src="main.js"></script>
+      
+</body>
+</html>
